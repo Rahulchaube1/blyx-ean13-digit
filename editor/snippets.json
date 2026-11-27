@@ -1,0 +1,12 @@
+{
+  "ean13_digit": {
+    "prefix": "ean13_digit",
+    "body": "ean13_digit(${1:digits})",
+    "description": "Ean13 Digit \u00b7 Derive the EAN-13 check digit from exactly twelve decimal data digits. Invalid input returns minus one."
+  },
+  "Import ean13_digit": {
+    "prefix": "use_ean13_digit",
+    "body": "use vendor::ean13_digit::ean13_digit;",
+    "description": "Import the installed Ean13 Digit module"
+  }
+}
