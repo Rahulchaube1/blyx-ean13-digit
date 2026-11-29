@@ -6,6 +6,9 @@ Derive the EAN-13 check digit from exactly twelve decimal data digits. Invalid i
 
 Data integrity, identifiers and formats · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-ean13-digit](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-ean13-digit.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-ean13-digit)
+
 ## Function
 
 ```blyx
